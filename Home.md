@@ -124,18 +124,30 @@
     Verifies the authenticity of a given data.
   - [deserialize(from:​)](./deserialize\(from_\))
   - [serialize(\_:​)](./serialize\(__\))
-  - [readObject(address:​)](./readObject\(address_\))
-  - [createCollectionPayload(\_:​\_:​\_:​\_:​\_:​\_:​\_:​\_:​\_:​\_:​\_:​\_:​\_:​\_:​\_:​)](./createCollectionPayload\(______________________________\))
-  - [createCollection(\_:​\_:​\_:​\_:​\_:​\_:​\_:​\_:​\_:​\_:​\_:​\_:​\_:​\_:​\_:​\_:​)](./createCollection\(________________________________\))
-  - [mintTokenPayload(\_:​\_:​\_:​\_:​\_:​)](./mintTokenPayload\(__________\))
-  - [mintToken(\_:​\_:​\_:​\_:​\_:​\_:​)](./mintToken\(____________\))
-  - [mintSoulBoundToken(\_:​\_:​\_:​\_:​\_:​\_:​\_:​)](./mintSoulBoundToken\(______________\))
-  - [burnToken(\_:​\_:​)](./burnToken\(____\))
-  - [freezeToken(\_:​\_:​)](./freezeToken\(____\))
-  - [unfreezeToken(\_:​\_:​)](./unfreezeToken\(____\))
-  - [addTokenProperty(\_:​\_:​\_:​)](./addTokenProperty\(______\))
-  - [removeTokenProperty(\_:​\_:​\_:​)](./removeTokenProperty\(______\))
-  - [updateTokenProperty(\_:​\_:​\_:​)](./updateTokenProperty\(______\))
+  - [readObject(address:​)](./readObject\(address_\)):
+    Fetches and returns a `ReadObject` from the given account address.
+  - [createCollectionPayload(*:​*:​\_:​\_:​\_:​\_:​\_:​\_:​\_:​\_:​\_:​\_:​\_:​\_:​\_:​)](./createCollectionPayload\(______________________________\)):
+    Constructs a `TransactionPayload` for creating a new token collection.
+  - [createCollection(*:​*:​\_:​\_:​\_:​\_:​\_:​\_:​\_:​\_:​\_:​\_:​\_:​\_:​\_:​\_:​)](./createCollection\(________________________________\)):
+    Creates a new token collection using the given parameters.
+  - [mintTokenPayload(*:​*:​\_:​\_:​\_:​)](./mintTokenPayload\(__________\)):
+    Constructs a TransactionPayload for minting a new token within a specified collection.
+  - [mintToken(*:​*:​\_:​\_:​\_:​\_:​)](./mintToken\(____________\)):
+    Mints a new token within a specified collection using the given parameters.
+  - [mintSoulBoundToken(*:​*:​\_:​\_:​\_:​\_:​\_:​)](./mintSoulBoundToken\(______________\)):
+    Mints a new soul-bound token within a specified collection using the given parameters.
+  - [burnToken(*:​*:​)](./burnToken\(____\)):
+    Burns a token from the given creator's account.
+  - [freezeToken(*:​*:​)](./freezeToken\(____\)):
+    Freezes the transfer of a token from the given creator's account.
+  - [unfreezeToken(*:​*:​)](./unfreezeToken\(____\)):
+    Unfreezes the transfer of a token from the given creator's account.
+  - [addTokenProperty(*:​*:​\_:​)](./addTokenProperty\(______\)):
+    Adds a property to a token from the given creator's account.
+  - [removeTokenProperty(*:​*:​\_:​)](./removeTokenProperty\(______\)):
+    Removes a property from a token from the given creator's account.
+  - [updateTokenProperty(*:​*:​\_:​)](./updateTokenProperty\(______\)):
+    Updates a property of a token from the given creator's account.
   - [fundAccount(*:​*:​)](./fundAccount\(____\)):
     Fund an account on the blockchain with a specified amount of currency.
   - [account(\_:​ledgerVersion:​)](./account\(__ledgerVersion_\))
@@ -206,7 +218,8 @@
   - [ed25519](./ed25519)
   - [multiEd25519](./multiEd25519)
   - [multiAgent](./multiAgent)
-  - [client](./client)
+  - [client](./client):
+    REST Client used for communicating with the Aptos Blockchain
   - [baseUrl](./baseUrl)
   - [restClient](./restClient)
   - [chainId](./chainId)
