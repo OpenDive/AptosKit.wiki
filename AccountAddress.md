@@ -3,12 +3,12 @@
 The Aptos Blockchain Account Address
 
 ``` swift
-public struct AccountAddress: KeyProtocol, Equatable, CustomStringConvertible 
+public struct AccountAddress: KeyProtocol, Equatable, CustomStringConvertible, Hashable 
 ```
 
 ## Inheritance
 
-`CustomStringConvertible`, `Equatable`, [`KeyProtocol`](./KeyProtocol)
+`CustomStringConvertible`, `Equatable`, `Hashable`, [`KeyProtocol`](./KeyProtocol)
 
 ## Initializers
 

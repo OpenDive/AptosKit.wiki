@@ -35,6 +35,13 @@
     An error associated with the Aptos REST Client
   - [InfoResponse](./InfoResponse):
     The API response to Get Info REST endpoint
+  - [Collection](./Collection)
+  - [InvalidPropertyType](./InvalidPropertyType)
+  - [Object](./Object)
+  - [Property](./Property)
+  - [PropertyMap](./PropertyMap)
+  - [Royalty](./Royalty)
+  - [Token](./Token)
   - [AnyTransactionArgument](./AnyTransactionArgument):
     Used for wrapping transaction arguments for supporting both singular and array objects
   - [EntryFunction](./EntryFunction):
@@ -93,6 +100,7 @@
   - [EncodingContainer](./EncodingContainer)
   - [EncodingProtocol](./EncodingProtocol)
   - [KeyProtocol](./KeyProtocol)
+  - [ReadObjectProtocol](./ReadObjectProtocol)
   - [TransactionProtocol](./TransactionProtocol)
   - [TypeProtcol](./TypeProtcol)
 
@@ -116,12 +124,14 @@
     Verifies the authenticity of a given data.
   - [deserialize(from:​)](./deserialize\(from_\))
   - [serialize(\_:​)](./serialize\(__\))
+  - [readObject(address:​)](./readObject\(address_\))
   - [fundAccount(*:​*:​)](./fundAccount\(____\)):
     Fund an account on the blockchain with a specified amount of currency.
   - [account(\_:​ledgerVersion:​)](./account\(__ledgerVersion_\))
   - [accountBalance(\_:​\_:​)](./accountBalance\(____\))
   - [accountSequenceNumber(\_:​\_:​)](./accountSequenceNumber\(____\))
   - [accountResource(\_:​\_:​\_:​)](./accountResource\(______\))
+  - [accountResources(\_:​\_:​)](./accountResources\(____\))
   - [getTableItem(\_:​\_:​\_:​\_:​\_:​\_:​)](./getTableItem\(____________\))
   - [aggregatorValue(\_:​\_:​\_:​)](./aggregatorValue\(______\))
   - [info()](./info\(\))
@@ -185,6 +195,7 @@
   - [ed25519](./ed25519)
   - [multiEd25519](./multiEd25519)
   - [multiAgent](./multiAgent)
+  - [client](./client)
   - [baseUrl](./baseUrl)
   - [restClient](./restClient)
   - [chainId](./chainId)
