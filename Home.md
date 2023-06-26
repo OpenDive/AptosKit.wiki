@@ -125,6 +125,17 @@
   - [deserialize(from:​)](./deserialize\(from_\))
   - [serialize(\_:​)](./serialize\(__\))
   - [readObject(address:​)](./readObject\(address_\))
+  - [createCollectionPayload(\_:​\_:​\_:​\_:​\_:​\_:​\_:​\_:​\_:​\_:​\_:​\_:​\_:​\_:​\_:​)](./createCollectionPayload\(______________________________\))
+  - [createCollection(\_:​\_:​\_:​\_:​\_:​\_:​\_:​\_:​\_:​\_:​\_:​\_:​\_:​\_:​\_:​\_:​)](./createCollection\(________________________________\))
+  - [mintTokenPayload(\_:​\_:​\_:​\_:​\_:​)](./mintTokenPayload\(__________\))
+  - [mintToken(\_:​\_:​\_:​\_:​\_:​\_:​)](./mintToken\(____________\))
+  - [mintSoulBoundToken(\_:​\_:​\_:​\_:​\_:​\_:​\_:​)](./mintSoulBoundToken\(______________\))
+  - [burnToken(\_:​\_:​)](./burnToken\(____\))
+  - [freezeToken(\_:​\_:​)](./freezeToken\(____\))
+  - [unfreezeToken(\_:​\_:​)](./unfreezeToken\(____\))
+  - [addTokenProperty(\_:​\_:​\_:​)](./addTokenProperty\(______\))
+  - [removeTokenProperty(\_:​\_:​\_:​)](./removeTokenProperty\(______\))
+  - [updateTokenProperty(\_:​\_:​\_:​)](./updateTokenProperty\(______\))
   - [fundAccount(*:​*:​)](./fundAccount\(____\)):
     Fund an account on the blockchain with a specified amount of currency.
   - [account(\_:​ledgerVersion:​)](./account\(__ledgerVersion_\))
