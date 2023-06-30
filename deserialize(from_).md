@@ -1,13 +1,13 @@
 # deserialize(from:)
 
 ``` swift
-public static func deserialize(from deserializer: Deserializer) throws -> Authenticator 
+public static func deserialize(from deserializer: Deserializer) throws -> TransactionPayload 
 ```
 
 # deserialize(from:)
 
 ``` swift
-public static func deserialize(from deserializer: Deserializer) throws -> TransactionPayload 
+public static func deserialize(from deserializer: Deserializer) throws -> Authenticator 
 ```
 
 # deserialize(from:)

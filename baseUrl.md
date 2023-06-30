@@ -1,11 +1,11 @@
 # baseUrl
 
 ``` swift
-public let baseUrl: String
+public var baseUrl: String
 ```
 
 # baseUrl
 
 ``` swift
-public var baseUrl: String
+public let baseUrl: String
 ```

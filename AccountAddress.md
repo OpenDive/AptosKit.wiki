@@ -145,6 +145,34 @@ An error of type AptosError indicating that the provided creator address or seed
 
 An AccountAddress instance representing the newly created resource account.
 
+### `forGuidObject(_:_:)`
+
+Generates an `AccountAddress` for a GUID object.
+
+``` swift
+public static func forGuidObject(_ creator: AccountAddress, _ creationNum: Int) throws -> AccountAddress 
+```
+
+This function takes in a creator address and a `creationNum` which it uses to serialize into an array of bytes.
+It then appends the creator address and `deriveObjectAddressFromGuid` to this array. It uses this byte array
+to compute a SHA-256 hash. This hash is then returned as a new `AccountAddress`.
+
+Note: This function uses the SHA-256 algorithm for hashing which is a part of the SHA-2 (Secure Hash Algorithm 2) set of cryptographic hash functions.
+Hash functions are fundamental to modern cryptography. These functions map binary strings of an arbitrary length to small binary strings of a fixed length.
+
+#### Parameters
+
+  - creator: The account address of the creator.
+  - creationNum: The creation number of the object.
+
+#### Throws
+
+This function throws an error if the process of creating the `AccountAddress` fails.
+
+#### Returns
+
+An `AccountAddress` which is generated for a GUID object.
+
 ### `forNamedObject(_:seed:)`
 
 Create an AccountAddress instance for a named object.

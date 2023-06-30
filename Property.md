@@ -164,10 +164,10 @@ public static func u256(_ name: String, _ value: UInt256) -> Property
 public static func string(_ name: String, _ value: String) -> Property 
 ```
 
-### `bool(_:_:)`
+### `bytes(_:_:)`
 
 ``` swift
-public static func bool(_ name: String, _ value: Data) -> Property 
+public static func bytes(_ name: String, _ value: Data) -> Property 
 ```
 
 ## Operators
