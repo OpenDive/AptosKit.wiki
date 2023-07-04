@@ -6,7 +6,27 @@ A BCS (Binary Canonical Serialization) Serializer meant for serializing data
 public class Serializer 
 ```
 
+## Initializers
+
+### `init()`
+
+``` swift
+public init() 
+```
+
 ## Methods
+
+### `output()`
+
+Returns the `_output` object.
+
+``` swift
+public func output() -> Data 
+```
+
+#### Returns
+
+`Data` object.
 
 ### `bool(_:_:)`
 

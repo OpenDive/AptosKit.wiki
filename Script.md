@@ -8,6 +8,14 @@ public struct Script: TransactionProtocol, Equatable
 
 `Equatable`, [`TransactionProtocol`](./TransactionProtocol)
 
+## Initializers
+
+### `init(code:args:tyArgs:)`
+
+``` swift
+public init(code: Data, args: [ScriptArgument], tyArgs: [TypeTag]) 
+```
+
 ## Properties
 
 ### `code`

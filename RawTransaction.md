@@ -8,6 +8,22 @@ public struct RawTransaction: KeyProtocol, Equatable
 
 `Equatable`, [`KeyProtocol`](./KeyProtocol)
 
+## Initializers
+
+### `init(sender:sequenceNumber:payload:maxGasAmount:gasUnitPrice:expirationTimestampSecs:chainId:)`
+
+``` swift
+public init(
+        sender: AccountAddress,
+        sequenceNumber: UInt64,
+        payload: TransactionPayload,
+        maxGasAmount: UInt64,
+        gasUnitPrice: UInt64,
+        expirationTimestampSecs: UInt64,
+        chainId: UInt8
+    ) 
+```
+
 ## Properties
 
 ### `sender`

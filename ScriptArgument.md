@@ -10,6 +10,14 @@ public struct ScriptArgument: KeyProtocol, Equatable
 
 `Equatable`, [`KeyProtocol`](./KeyProtocol)
 
+## Initializers
+
+### `init(_:_:)`
+
+``` swift
+public init(_ variant: UInt8, _ value: Any) throws 
+```
+
 ## Properties
 
 ### `u8`
@@ -17,7 +25,7 @@ public struct ScriptArgument: KeyProtocol, Equatable
 UInt8 Variant
 
 ``` swift
-public static let u8: Int = 0
+public static let u8: UInt8 = 0
 ```
 
 ### `u64`
@@ -25,7 +33,7 @@ public static let u8: Int = 0
 UInt64 Variant
 
 ``` swift
-public static let u64: Int = 1
+public static let u64: UInt8 = 1
 ```
 
 ### `u128`
@@ -33,7 +41,7 @@ public static let u64: Int = 1
 UInt128 Variant
 
 ``` swift
-public static let u128: Int = 2
+public static let u128: UInt8 = 2
 ```
 
 ### `address`
@@ -41,7 +49,7 @@ public static let u128: Int = 2
 AccountAddress Variant
 
 ``` swift
-public static let address: Int = 3
+public static let address: UInt8 = 3
 ```
 
 ### `u8Vector`
@@ -49,7 +57,7 @@ public static let address: Int = 3
 Vector Variant
 
 ``` swift
-public static let u8Vector: Int = 4
+public static let u8Vector: UInt8 = 4
 ```
 
 ### `bool`
@@ -57,7 +65,7 @@ public static let u8Vector: Int = 4
 Boolean Variant
 
 ``` swift
-public static let bool: Int = 5
+public static let bool: UInt8 = 5
 ```
 
 ### `u16`
@@ -65,7 +73,7 @@ public static let bool: Int = 5
 UInt16 Variant
 
 ``` swift
-public static let u16: Int = 6
+public static let u16: UInt8 = 6
 ```
 
 ### `u32`
@@ -73,7 +81,7 @@ public static let u16: Int = 6
 UInt32 Variant
 
 ``` swift
-public static let u32: Int = 7
+public static let u32: UInt8 = 7
 ```
 
 ### `u256`
@@ -81,7 +89,7 @@ public static let u32: Int = 7
 UInt256 Variant
 
 ``` swift
-public static let u256: Int = 8
+public static let u256: UInt8 = 8
 ```
 
 ### `variant`
@@ -89,7 +97,7 @@ public static let u256: Int = 8
 The variant value itself
 
 ``` swift
-public var variant: Int
+public var variant: UInt8
 ```
 
 ### `value`
