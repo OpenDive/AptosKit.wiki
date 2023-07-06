@@ -6,6 +6,19 @@ Used for the rotating proof challenge for the Aptos Blockchain
 public struct RotatingProofChallenge 
 ```
 
+## Initializers
+
+### `init(sequence_number:originator:currentAuthKey:newPublicKey:)`
+
+``` swift
+public init(
+        sequence_number: Int,
+        originator: AccountAddress,
+        currentAuthKey: AccountAddress,
+        newPublicKey: Data
+    ) throws 
+```
+
 ## Methods
 
 ### `serialize(_:)`

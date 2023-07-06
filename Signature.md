@@ -20,6 +20,12 @@ public var description: String
 
 ## Methods
 
+### `data()`
+
+``` swift
+public func data() -> Data 
+```
+
 ### `deserialize(from:)`
 
 ``` swift

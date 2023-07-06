@@ -3,12 +3,20 @@
 The ED25519 Multi-Public Key
 
 ``` swift
-public struct MultiPublicKey: EncodingProtocol, CustomStringConvertible, Equatable 
+public struct MultiPublicKey: EncodingProtocol, CustomStringConvertible, Equatable, KeyProtocol 
 ```
 
 ## Inheritance
 
-`CustomStringConvertible`, [`EncodingProtocol`](./EncodingProtocol), `Equatable`
+`CustomStringConvertible`, [`EncodingProtocol`](./EncodingProtocol), `Equatable`, [`KeyProtocol`](./KeyProtocol)
+
+## Initializers
+
+### `init(keys:threshold:checked:)`
+
+``` swift
+public init(keys: [PublicKey], threshold: Int, checked: Bool = true) throws 
+```
 
 ## Properties
 
@@ -111,3 +119,9 @@ public func serialize(_ serializer: Serializer) throws
 #### Throws
 
 An error if the serialization fails.
+
+### `deserialize(from:)`
+
+``` swift
+public static func deserialize(from deserializer: Deserializer) throws -> MultiPublicKey 
+```

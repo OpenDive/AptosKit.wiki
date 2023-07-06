@@ -28,6 +28,14 @@ The length of the key in bytes
 public static let LENGTH: Int = 32
 ```
 
+### `key`
+
+The key itself
+
+``` swift
+public let key: Data
+```
+
 ### `description`
 
 ``` swift

@@ -7,11 +7,11 @@ public static func deserialize(from deserializer: Deserializer) throws -> Transa
 # deserialize(from:)
 
 ``` swift
-public static func deserialize(from deserializer: Deserializer) throws -> TypeTag 
+public static func deserialize(from deserializer: Deserializer) throws -> Authenticator 
 ```
 
 # deserialize(from:)
 
 ``` swift
-public static func deserialize(from deserializer: Deserializer) throws -> Authenticator 
+public static func deserialize(from deserializer: Deserializer) throws -> TypeTag 
 ```

@@ -49,6 +49,27 @@ value is represented as UInt8 where true is encoded as 1 and false is encoded as
 
 An AptosError object that's an invalid data value with the supported type of either `Bool` or `[Bool]`, if the provided value does not match either a Bool or an array of Bools.
 
+### `toBytes(_:_:)`
+
+Convert a Data value or an array of Data values into bytes using a custom Serializer.
+
+``` swift
+public static func toBytes<T: EncodingContainer>(_ serializer: Serializer, _ value: T) throws 
+```
+
+This function takes a custom Serializer and a generic value conforming to the EncodingContainer protocol,
+and attempts to convert the value as a single Data object or an array of Data objects into bytes. The
+bytes are appended to the Serializer's output buffer.
+
+#### Parameters
+
+  - serializer: A custom Serializer instance to be used for converting data into bytes.
+  - value: A generic value conforming to EncodingContainer, which is either a Data object or an array of Data objects.
+
+#### Throws
+
+An AptosError object that's an invalid data value with the supported type of either Data or \[Data\], if the provided value does not match either a Data object or an array of Data objects.
+
 ### `_struct(_:value:)`
 
 Serialize a value conforming to the EncodingProtocol using a custom Serializer, ensuring it conforms to the KeyProtocol.

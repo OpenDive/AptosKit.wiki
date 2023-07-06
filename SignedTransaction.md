@@ -10,6 +10,14 @@ public struct SignedTransaction: KeyProtocol, Equatable
 
 `Equatable`, [`KeyProtocol`](./KeyProtocol)
 
+## Initializers
+
+### `init(transaction:authenticator:)`
+
+``` swift
+public init(transaction: RawTransaction, authenticator: Authenticator) 
+```
+
 ## Properties
 
 ### `transaction`

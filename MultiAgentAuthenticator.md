@@ -8,6 +8,14 @@ public struct MultiAgentAuthenticator: AuthenticatorProtocol
 
 [`AuthenticatorProtocol`](./AuthenticatorProtocol)
 
+## Initializers
+
+### `init(sender:secondarySigner:)`
+
+``` swift
+public init(sender: Authenticator, secondarySigner: [(AccountAddress, Authenticator)]) 
+```
+
 ## Properties
 
 ### `sender`

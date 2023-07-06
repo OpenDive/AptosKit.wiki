@@ -3,12 +3,20 @@
 The ED25519 Multi-Signature
 
 ``` swift
-public struct MultiSignature: EncodingProtocol, Equatable 
+public struct MultiSignature: EncodingProtocol, Equatable, KeyProtocol 
 ```
 
 ## Inheritance
 
-[`EncodingProtocol`](./EncodingProtocol), `Equatable`
+[`EncodingProtocol`](./EncodingProtocol), `Equatable`, [`KeyProtocol`](./KeyProtocol)
+
+## Initializers
+
+### `init(publicKey:signatureMap:)`
+
+``` swift
+public init(publicKey: MultiPublicKey, signatureMap: [(PublicKey, Signature)]) 
+```
 
 ## Properties
 
@@ -59,3 +67,9 @@ public func serialize(_ serializer: Serializer) throws
 #### Throws
 
 An error if the serialization fails.
+
+### `deserialize(from:)`
+
+``` swift
+public static func deserialize(from deserializer: Deserializer) throws -> MultiSignature 
+```

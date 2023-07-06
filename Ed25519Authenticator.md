@@ -8,6 +8,14 @@ public struct Ed25519Authenticator: AuthenticatorProtocol
 
 [`AuthenticatorProtocol`](./AuthenticatorProtocol)
 
+## Initializers
+
+### `init(publicKey:signature:)`
+
+``` swift
+public init(publicKey: PublicKey, signature: Signature) 
+```
+
 ## Properties
 
 ### `publicKey`

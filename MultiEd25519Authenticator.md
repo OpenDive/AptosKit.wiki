@@ -8,6 +8,14 @@ public struct MultiEd25519Authenticator: AuthenticatorProtocol
 
 [`AuthenticatorProtocol`](./AuthenticatorProtocol)
 
+## Initializers
+
+### `init(publicKey:signature:)`
+
+``` swift
+public init(publicKey: MultiPublicKey, signature: MultiSignature) 
+```
+
 ## Properties
 
 ### `publicKey`
