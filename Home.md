@@ -165,7 +165,9 @@
   - [waitForTransaction(\_:​)](./waitForTransaction\(__\))
   - [createMultiAgentBcsTransaction(\_:​\_:​\_:​)](./createMultiAgentBcsTransaction\(______\))
   - [createBcsTransaction(\_:​\_:​)](./createBcsTransaction\(____\))
+  - [createBcsTransaction(\_:​\_:​\_:​)](./createBcsTransaction\(______\))
   - [createBcsSignedTransaction(\_:​\_:​)](./createBcsSignedTransaction\(____\))
+  - [createBcsSignedTransaction(\_:​\_:​\_:​)](./createBcsSignedTransaction\(______\))
   - [transfer(\_:​\_:​\_:​)](./transfer\(______\))
   - [bcsTransfer(\_:​\_:​\_:​)](./bcsTransfer\(______\))
   - [createCollection(\_:​\_:​\_:​\_:​)](./createCollection\(________\))
@@ -196,7 +198,7 @@
     Deserialize a sequence of values from the Deserializer's input data buffer.
   - [string(\_:​)](./string\(__\)):
     Deserialize a string from the Deserializer's input data buffer.
-  - [\_struct(type:​)](./_struct\(type_\)):
+  - [*struct(*:​)](./_struct\(__\)):
     Deserialize a structure that conforms to the KeyProtocol from the Deserializer's input data buffer.
   - [u8(\_:​)](./u8\(__\)):
     Deserialize a UInt8 value from the Deserializer's input data buffer.

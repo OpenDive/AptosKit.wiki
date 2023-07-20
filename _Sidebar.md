@@ -101,7 +101,7 @@
 <details>
 <summary>Global Functions</summary>
 
-  - [\_struct(type:)](./_struct\(type_\))
+  - [\_struct(\_:)](./_struct\(__\))
   - [account(\_:ledgerVersion:)](./account\(__ledgerVersion_\))
   - [accountBalance(\_:\_:)](./accountBalance\(____\))
   - [accountResource(\_:\_:\_:)](./accountResource\(______\))
@@ -115,7 +115,9 @@
   - [burnToken(\_:\_:)](./burnToken\(____\))
   - [claimToken(\_:\_:\_:\_:\_:\_:)](./claimToken\(____________\))
   - [createBcsSignedTransaction(\_:\_:)](./createBcsSignedTransaction\(____\))
+  - [createBcsSignedTransaction(\_:\_:\_:)](./createBcsSignedTransaction\(______\))
   - [createBcsTransaction(\_:\_:)](./createBcsTransaction\(____\))
+  - [createBcsTransaction(\_:\_:\_:)](./createBcsTransaction\(______\))
   - [createCollection(\_:\_:\_:\_:)](./createCollection\(________\))
   - [createCollection(\_:\_:\_:\_:\_:\_:\_:\_:\_:\_:\_:\_:\_:\_:\_:\_:)](./createCollection\(________________________________\))
   - [createCollectionPayload(\_:\_:\_:\_:\_:\_:\_:\_:\_:\_:\_:\_:\_:\_:\_:)](./createCollectionPayload\(______________________________\))
